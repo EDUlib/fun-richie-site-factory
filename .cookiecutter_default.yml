@@ -1,0 +1,6 @@
+default_context:
+    _organization: edulib
+    _org_dockerhub: fundocker
+    _nginx_image_name: fundocker/openshift-nginx
+    _nginx_image_tag: 1.13
+    _elasticsearch_image_name: fundocker/openshift-elasticsearch:6.6.2
